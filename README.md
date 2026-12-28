@@ -24,3 +24,6 @@ The unit tests are CPU-side. The self-test and capture tour invoke the actual GP
 
 The separate browser demo is part of the portfolio project. This repository contains the original native application only. Simulation results do not represent measured quantum hardware data; explanations and model assumptions may contain errors.
 
+## License
+
+The project's original Rust code, WGSL shaders and documentation are available under the [MIT License](LICENSE). Dependencies and fonts retain their own licenses. See [Third-party components](THIRD_PARTY.md) before distributing a compiled application.
